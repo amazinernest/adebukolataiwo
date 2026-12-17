@@ -1,0 +1,1461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Publications — Dr. Adebukola Taiwo</title>
+<meta name="description" content="Full, searchable list of Dr. Adebukola Taiwo's 39 peer-reviewed publications in psychometrics, mental health assessment, and educational testing (2008–2025).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================================
+   Adebukola Taiwo — Premium Academic Portfolio
+   Design tokens: deep navy / royal blue / gold, warm paper background.
+   Signature motif: the item-characteristic / normal-distribution curve —
+   a direct visual reference to psychometric measurement — recurs as a
+   hero backdrop, section divider, and card icon throughout the site.
+   ========================================================================== */
+
+:root{
+  /* --- palette --- */
+  --navy:        #0F2038;
+  --navy-deep:   #0A1628;
+  --royal:       #2C4E9B;
+  --royal-light: #4A6FC4;
+  --gold:        #C9A961;
+  --gold-deep:   #A8843F;
+  --paper:       #FAF8F3;
+  --mist:        #EEF1F7;
+  --ink:         #1B2431;
+  --ink-soft:    #4B5568;
+  --line:        #DCE1EA;
+  --white:       #FFFFFF;
+
+  /* --- type --- */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body:    "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono:    "IBM Plex Mono", ui-monospace, monospace;
+
+  /* --- layout --- */
+  --wrap: 1180px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --ease: cubic-bezier(.22,.61,.36,1);
+}
+
+/* ---------- reset ---------- */
+*, *::before, *::after{ box-sizing: border-box; }
+html{ scroll-behavior: smooth; }
+body{
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+img{ max-width: 100%; display: block; }
+a{ color: inherit; text-decoration: none; }
+ul{ list-style: none; margin: 0; padding: 0; }
+h1,h2,h3,h4{
+  font-family: var(--font-display);
+  color: var(--navy);
+  margin: 0 0 .5em;
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+p{ margin: 0 0 1.1em; color: var(--ink-soft); }
+button{ font-family: inherit; }
+
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior: auto; }
+  *, *::before, *::after{ animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
+
+:focus-visible{
+  outline: 2px solid var(--gold-deep);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.wrap{
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.eyebrow{
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  margin: 0 0 0.9em;
+  display: block;
+}
+
+/* ---------- buttons ---------- */
+.btn{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 15px 30px;
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease), background .3s var(--ease), color .3s var(--ease);
+  position: relative;
+  overflow: hidden;
+}
+.btn:hover{ transform: translateY(-2px); }
+.btn-navy{ background: var(--navy); color: var(--white); }
+.btn-navy:hover{ background: var(--navy-deep); box-shadow: 0 12px 24px -8px rgba(15,32,56,.45); }
+.btn-gold{ background: var(--gold); color: var(--navy-deep); }
+.btn-gold:hover{ background: var(--gold-deep); color: var(--white); box-shadow: 0 12px 24px -8px rgba(169,132,63,.5); }
+.btn-outline{ background: transparent; color: var(--navy); border-color: var(--navy); }
+.btn-outline:hover{ background: var(--navy); color: var(--white); }
+.btn-outline-light{ background: transparent; color: var(--white); border-color: rgba(255,255,255,.4); }
+.btn-outline-light:hover{ background: rgba(255,255,255,.12); border-color: var(--white); }
+.btn-small{ padding: 10px 22px; font-size: 0.85rem; }
+.full-width{ width: 100%; }
+
+/* ripple */
+.btn::after{
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,.5);
+  width: 10px; height: 10px;
+  opacity: 0;
+  transform: scale(1);
+  pointer-events: none;
+  left: var(--rx, 50%); top: var(--ry, 50%);
+  translate: -50% -50%;
+}
+.btn.rippling::after{ animation: ripple .6s var(--ease); }
+@keyframes ripple{
+  0%{ opacity: .55; transform: scale(0); }
+  100%{ opacity: 0; transform: scale(28); }
+}
+
+/* ---------- header / nav ---------- */
+.progress-bar{
+  position: fixed; top: 0; left: 0; height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--royal));
+  width: 0%; z-index: 1000; transition: width .1s linear;
+}
+.site-header{
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 900;
+  padding: 22px 0;
+  transition: background .35s var(--ease), padding .35s var(--ease), box-shadow .35s var(--ease), backdrop-filter .35s var(--ease);
+}
+.site-header.scrolled{
+  padding: 14px 0;
+  background: rgba(250,248,243,.85);
+  backdrop-filter: blur(14px) saturate(160%);
+  box-shadow: 0 8px 30px -12px rgba(15,32,56,.18);
+}
+.header-inner{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand{ display: flex; align-items: center; gap: 12px; }
+.brand-mark{
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--gold);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1rem;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.brand-name{
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: var(--navy);
+}
+.main-nav{ display: flex; align-items: center; gap: 36px; }
+.main-nav ul{ display: flex; gap: 32px; }
+.main-nav a:not(.btn){
+  font-size: 0.95rem;
+  font-weight: 500;
+  position: relative;
+  padding: 4px 0;
+  color: var(--ink);
+}
+.main-nav a:not(.btn)::after{
+  content: "";
+  position: absolute; left: 0; right: 100%; bottom: -2px;
+  height: 2px; background: var(--gold-deep);
+  transition: right .3s var(--ease);
+}
+.main-nav a:not(.btn):hover::after,
+.main-nav a.active::after{ right: 0; }
+.main-nav a.active{ color: var(--navy); font-weight: 600; }
+
+.menu-toggle{
+  display: none;
+  width: 42px; height: 42px;
+  border: none; background: none;
+  flex-direction: column; align-items: center; justify-content: center;
+  gap: 5px; cursor: pointer;
+}
+.menu-toggle span{
+  width: 24px; height: 2px; background: var(--navy);
+  transition: transform .3s var(--ease), opacity .3s var(--ease);
+}
+.menu-toggle.open span:nth-child(1){ transform: translateY(7px) rotate(45deg); }
+.menu-toggle.open span:nth-child(2){ opacity: 0; }
+.menu-toggle.open span:nth-child(3){ transform: translateY(-7px) rotate(-45deg); }
+
+.mobile-nav{
+  position: fixed; inset: 0; z-index: 800;
+  background: var(--navy);
+  display: flex; align-items: center; justify-content: center;
+  transform: translateY(-100%);
+  transition: transform .45s var(--ease);
+}
+.mobile-nav.open{ transform: translateY(0); }
+.mobile-nav ul{ display: flex; flex-direction: column; gap: 28px; text-align: center; }
+.mobile-nav a:not(.btn){ font-family: var(--font-display); font-size: 2rem; color: var(--white); }
+.mobile-nav .btn{ margin-top: 12px; }
+
+/* ---------- hero ---------- */
+.hero{
+  position: relative;
+  padding: 190px 0 120px;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--mist) 0%, var(--paper) 60%);
+}
+.hero-curve{
+  position: absolute; inset: 0; z-index: 0; pointer-events: none;
+}
+.hero-curve svg{ width: 100%; height: 100%; }
+.hero-curve path{
+  fill: none;
+  stroke: var(--royal);
+  stroke-width: 1.4;
+  opacity: 0.16;
+}
+#bellCurve{ stroke: var(--gold-deep); opacity: 0.12; }
+.hero-grid{
+  position: relative; z-index: 1;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 60px;
+  align-items: center;
+}
+.hero-greeting{
+  display: block;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 1.05rem;
+  color: var(--ink-soft);
+  margin-bottom: 6px;
+}
+.hero h1{ font-size: clamp(2.4rem, 4.4vw, 3.6rem); margin-bottom: .4em; }
+.hero-lede{ font-size: 1.1rem; max-width: 46ch; }
+.hero-actions{ display: flex; gap: 16px; margin: 30px 0 34px; flex-wrap: wrap; }
+.hero-social{
+  display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+  font-size: 0.9rem;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+.hero-social-label{ font-family: var(--font-mono); font-size: .75rem; color: var(--ink-soft); text-transform: uppercase; letter-spacing: .08em; }
+.hero-social a{ font-weight: 600; color: var(--royal); border-bottom: 1px solid transparent; }
+.hero-social a:hover{ border-color: var(--royal); }
+.orcid{ font-family: var(--font-mono); font-size: .78rem; color: var(--ink-soft); }
+
+.hero-figure{ position: relative; display: flex; justify-content: center; }
+.portrait-frame{
+  position: relative;
+  width: 340px; max-width: 100%;
+  border-radius: var(--radius-lg);
+  padding: 14px;
+  background: var(--white);
+  box-shadow: 0 30px 60px -20px rgba(15,32,56,.28);
+}
+.portrait-frame.small{ width: 260px; margin: 0 auto 28px; }
+.portrait-placeholder{
+  aspect-ratio: 4/5;
+  border-radius: calc(var(--radius-lg) - 6px);
+  background:
+    radial-gradient(circle at 30% 20%, rgba(201,169,97,.35), transparent 55%),
+    linear-gradient(160deg, var(--navy) 0%, var(--royal) 100%);
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+.portrait-placeholder::before{
+  content: "";
+  position: absolute; inset: 0;
+  background-image: repeating-linear-gradient(120deg, rgba(255,255,255,.05) 0 2px, transparent 2px 34px);
+}
+.portrait-placeholder span{
+  font-family: var(--font-display);
+  font-size: 4.5rem;
+  color: rgba(255,255,255,.92);
+  letter-spacing: .02em;
+}
+.portrait-placeholder img{
+  width: 100%; height: 100%; object-fit: cover; object-position: center top;
+  position: relative; z-index: 1;
+}
+.portrait-tag{
+  position: absolute; left: 24px; bottom: -22px;
+  background: var(--white);
+  padding: 12px 18px;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 14px 30px -10px rgba(15,32,56,.25);
+  display: flex; flex-direction: column; gap: 2px;
+}
+.tag-label{ font-weight: 700; font-size: .85rem; color: var(--navy); }
+.tag-sub{ font-family: var(--font-mono); font-size: .7rem; color: var(--ink-soft); }
+
+.floating-shape{
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+  opacity: .5;
+  animation: float 7s ease-in-out infinite;
+}
+.shape-1{ width: 70px; height: 70px; background: var(--gold); top: -10px; right: 10px; animation-delay: 0s; }
+.shape-2{ width: 40px; height: 40px; background: var(--royal); bottom: 30px; left: -18px; animation-delay: 2s; }
+@keyframes float{
+  0%,100%{ transform: translateY(0) translateX(0); }
+  50%{ transform: translateY(-18px) translateX(8px); }
+}
+
+.scroll-indicator{
+  position: absolute; bottom: 32px; left: 50%; translate: -50% 0;
+  width: 26px; height: 42px; border: 2px solid var(--ink-soft);
+  border-radius: 100px; display: flex; justify-content: center; padding-top: 8px;
+  opacity: .5;
+}
+.scroll-indicator span{
+  width: 4px; height: 8px; border-radius: 2px; background: var(--ink-soft);
+  animation: scrollDot 1.8s ease-in-out infinite;
+}
+@keyframes scrollDot{
+  0%{ transform: translateY(0); opacity: 1; }
+  100%{ transform: translateY(14px); opacity: 0; }
+}
+
+/* ---------- stats band ---------- */
+.stats-band{
+  background: var(--navy);
+  padding: 56px 0;
+  position: relative;
+}
+.stats-grid{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+}
+.stat{ display: flex; flex-direction: column; align-items: center; }
+.stat-number{
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  color: var(--gold);
+  font-weight: 600;
+  line-height: 1;
+}
+.stat-plus{ font-family: var(--font-display); color: var(--gold); font-size: 1.6rem; }
+.stat-label{
+  font-family: var(--font-mono);
+  font-size: .74rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: rgba(255,255,255,.68);
+  margin-top: 10px;
+  max-width: 16ch;
+}
+
+/* ---------- generic section ---------- */
+.section{ padding: 110px 0; position: relative; }
+.section-head{ text-align: center; max-width: 640px; margin-left: auto; margin-right: auto; margin-bottom: 60px; }
+.section-head h2{ font-size: clamp(1.9rem, 3vw, 2.5rem); }
+
+/* ---------- research statement (editorial) ---------- */
+.research-statement{ background: var(--white); }
+.editorial-grid{ }
+.editorial-lead{ max-width: 900px; margin: 0 auto 64px; text-align: center; }
+.drop-cap{ font-size: 1.2rem; color: var(--ink); }
+.drop-cap:first-letter{
+  font-family: var(--font-display);
+  font-size: 3.6rem;
+  float: left;
+  line-height: .8;
+  margin: 8px 10px 0 0;
+  color: var(--royal);
+  font-weight: 600;
+}
+.research-columns{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-bottom: 56px;
+}
+.research-card{
+  background: var(--mist);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 34px 28px;
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s var(--ease);
+}
+.research-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 24px 44px -20px rgba(15,32,56,.22);
+  border-color: var(--royal-light);
+}
+.research-icon{
+  display: inline-flex; width: 48px; height: 48px;
+  margin-bottom: 18px;
+}
+.research-icon svg{ width: 100%; height: 100%; fill: none; stroke: var(--royal); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.research-card h3{ font-size: 1.1rem; margin-bottom: .5em; }
+.research-card p{ font-size: .93rem; margin-bottom: 0; }
+
+.future-directions{
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 40px;
+  border-left: 3px solid var(--gold);
+  background: var(--mist);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+.future-directions h3{ font-size: 1.2rem; }
+.future-directions p{ margin-bottom: 0; }
+
+/* ---------- skills ---------- */
+.skills-section{ background: var(--mist); }
+.skills-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.skills-list{ display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.skills-list li{
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 16px 18px;
+  font-weight: 600;
+  font-size: .92rem;
+  color: var(--navy);
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+}
+.skills-list li:hover{ transform: translateY(-4px); box-shadow: 0 14px 26px -14px rgba(15,32,56,.25); }
+.skills-more{ grid-column: 1 / -1; background: var(--navy); color: var(--white) !important; }
+
+/* ---------- teaching philosophy ---------- */
+.teaching-philosophy{ background: var(--white); }
+.philosophy-grid{
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+}
+.philosophy-media{
+  background: var(--navy);
+  border-radius: var(--radius-lg);
+  padding: 50px 36px;
+  text-align: center;
+  position: sticky; top: 120px;
+}
+.quote-mark{
+  font-family: var(--font-display);
+  font-size: 6rem;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 20px;
+}
+.philosophy-media .btn{ margin-top: 10px; }
+
+/* ---------- publications ---------- */
+.publications-section{ background: var(--mist); }
+.pub-list{ display: flex; flex-direction: column; gap: 18px; }
+.pub-card{
+  display: grid;
+  grid-template-columns: 90px 1fr auto;
+  gap: 24px;
+  align-items: center;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 26px 30px;
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+}
+.pub-card:hover{ transform: translateY(-4px); box-shadow: 0 20px 40px -20px rgba(15,32,56,.2); }
+.pub-year{
+  font-family: var(--font-mono);
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--gold-deep);
+}
+.pub-body h3{ font-size: 1.02rem; margin-bottom: .3em; }
+.pub-authors{ font-size: .85rem; margin: 0 0 .2em; font-style: italic; }
+.pub-journal{ font-size: .82rem; margin: 0; color: var(--ink-soft); }
+.pub-link{
+  font-weight: 600; font-size: .88rem; color: var(--royal);
+  white-space: nowrap;
+}
+.pub-link:hover{ text-decoration: underline; }
+.pub-link-muted{ color: var(--ink-soft); font-weight: 500; font-style: italic; }
+.pub-cta{ text-align: center; margin-top: 44px; }
+
+/* ---------- publications page toolbar & pager ---------- */
+.pub-toolbar{
+  display: flex; gap: 16px; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  margin-bottom: 34px; padding: 22px 26px;
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-md);
+}
+.pub-search-field{ flex: 1 1 260px; position: relative; }
+.pub-search-field input{
+  width: 100%; padding: 12px 16px 12px 40px; border: 1px solid var(--line);
+  border-radius: 100px; font-size: .92rem; background: var(--mist);
+}
+.pub-search-field input:focus{ outline: none; border-color: var(--royal); background: var(--white); }
+.pub-search-field::before{
+  content: "⌕"; position: absolute; left: 16px; top: 50%; translate: 0 -50%;
+  color: var(--ink-soft); font-size: 1.1rem;
+}
+.pub-year-field select{
+  padding: 12px 18px; border: 1px solid var(--line); border-radius: 100px;
+  background: var(--mist); font-size: .9rem; font-weight: 600; color: var(--navy); cursor: pointer;
+}
+.pub-count{ font-family: var(--font-mono); font-size: .8rem; color: var(--ink-soft); white-space: nowrap; }
+.pub-empty{ text-align: center; padding: 60px 20px; color: var(--ink-soft); }
+.pub-pager{ display: flex; justify-content: center; gap: 8px; margin-top: 40px; flex-wrap: wrap; }
+.pager-btn{
+  border: 1px solid var(--line); background: var(--white); border-radius: 8px;
+  padding: 9px 16px; font-size: .88rem; font-weight: 600; cursor: pointer;
+  transition: background .25s var(--ease), color .25s var(--ease), border-color .25s var(--ease);
+}
+.pager-btn:hover:not(:disabled){ border-color: var(--royal); color: var(--royal); }
+.pager-btn.active{ background: var(--navy); color: var(--white); border-color: var(--navy); }
+.pager-btn:disabled{ opacity: .4; cursor: not-allowed; }
+
+/* ---------- awards / service page ---------- */
+.honors-grid{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.honor-card{
+  background: linear-gradient(160deg, var(--navy), var(--navy-deep));
+  color: var(--white); border-radius: var(--radius-md); padding: 30px;
+  text-align: center;
+}
+.honor-card .honor-year{ font-family: var(--font-mono); color: var(--gold); font-size: .8rem; display: block; margin-bottom: 10px; }
+.honor-card h3{ color: var(--white); font-size: 1.05rem; margin: 0; }
+
+.service-list{ max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 2px; }
+.service-item{
+  display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+  padding: 18px 0; border-bottom: 1px solid var(--line);
+}
+.service-item .service-role{ font-weight: 600; color: var(--navy); }
+.service-item .service-years{ font-family: var(--font-mono); font-size: .82rem; color: var(--gold-deep); white-space: nowrap; }
+
+.presentation-card, .conference-card{
+  background: var(--mist); border: 1px solid var(--line); border-radius: var(--radius-md);
+  padding: 26px 28px; margin-bottom: 16px;
+}
+.presentation-card .pres-year, .conference-card .conf-year{
+  font-family: var(--font-mono); color: var(--gold-deep); font-size: .82rem; font-weight: 600;
+}
+.presentation-card h3, .conference-card h3{ font-size: 1.02rem; margin: 6px 0 4px; }
+.paper-tag{
+  display: inline-block; margin-top: 10px; font-size: .82rem;
+  background: var(--white); border: 1px solid var(--line); border-radius: 100px;
+  padding: 6px 14px; color: var(--royal); font-weight: 600;
+}
+
+.membership-grid{ display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.membership-card{
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-sm);
+  padding: 20px 22px; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+}
+.membership-card .member-since{ font-family: var(--font-mono); font-size: .78rem; color: var(--gold-deep); white-space: nowrap; }
+
+.tools-grid{ display: flex; flex-wrap: wrap; gap: 12px; }
+.tool-chip{
+  background: var(--navy); color: var(--white); padding: 10px 20px;
+  border-radius: 100px; font-size: .88rem; font-weight: 600;
+}
+
+/* ---------- engagement ---------- */
+.engagement-section{ background: var(--white); }
+.engagement-grid{
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 50px;
+  align-items: center;
+}
+.engagement-card{
+  background: linear-gradient(160deg, var(--navy), var(--navy-deep));
+  border-radius: var(--radius-lg);
+  padding: 44px 38px;
+  color: var(--white);
+}
+.engagement-card h3{ color: var(--white); font-size: 1.4rem; }
+.engagement-card p{ color: rgba(255,255,255,.75); }
+
+/* ---------- footer ---------- */
+.site-footer{ background: var(--navy-deep); color: rgba(255,255,255,.8); padding: 80px 0 0; }
+.footer-grid{
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 0.8fr;
+  gap: 50px;
+  padding-bottom: 50px;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+.footer-brand p{ color: rgba(255,255,255,.85); }
+.footer-brand .brand-mark{ background: var(--gold); color: var(--navy-deep); margin-bottom: 16px; }
+.footer-brand > p:first-of-type{ font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; color: var(--white); margin: 10px 0 12px; }
+.footer-tagline{ font-size: .9rem; max-width: 42ch; }
+.footer-nav h4, .footer-social h4{ color: var(--white); font-family: var(--font-mono); font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 18px; }
+.footer-nav ul{ display: flex; flex-direction: column; gap: 12px; }
+.footer-nav a:hover{ color: var(--gold); }
+.social-icons{ display: flex; gap: 12px; margin-bottom: 20px; }
+.social-icons a{
+  width: 40px; height: 40px; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.25);
+  display: flex; align-items: center; justify-content: center;
+  font-size: .8rem; font-weight: 600;
+  transition: background .3s var(--ease), border-color .3s var(--ease);
+}
+.social-icons a:hover{ background: var(--gold); color: var(--navy-deep); border-color: var(--gold); }
+.footer-bottom{
+  display: flex; justify-content: space-between;
+  padding: 26px 0;
+  font-size: .82rem;
+  color: rgba(255,255,255,.5);
+}
+
+/* ---------- scroll to top ---------- */
+.scroll-top{
+  position: fixed; right: 28px; bottom: 28px; z-index: 700;
+  width: 48px; height: 48px; border-radius: 50%;
+  background: var(--navy); color: var(--gold);
+  border: none; font-size: 1.2rem; cursor: pointer;
+  opacity: 0; visibility: hidden; transform: translateY(10px);
+  transition: opacity .3s var(--ease), transform .3s var(--ease), visibility .3s;
+  box-shadow: 0 14px 30px -10px rgba(15,32,56,.4);
+}
+.scroll-top.visible{ opacity: 1; visibility: visible; transform: translateY(0); }
+.scroll-top:hover{ background: var(--navy-deep); }
+
+/* ---------- page hero (about / contact) ---------- */
+.page-hero{
+  position: relative;
+  padding: 180px 0 90px;
+  background: linear-gradient(180deg, var(--mist), var(--paper));
+  overflow: hidden;
+  text-align: center;
+}
+.page-hero-curve{ position: absolute; inset: 0; z-index: 0; }
+.page-hero-curve svg{ width: 100%; height: 100%; }
+.page-hero-curve path{ fill: none; stroke: var(--royal); stroke-width: 1.4; opacity: .14; }
+.page-hero .wrap{ position: relative; z-index: 1; }
+.page-hero h1{ font-size: clamp(2.2rem, 4vw, 3rem); }
+.page-hero-lede{ max-width: 560px; margin: 0 auto; }
+
+/* ---------- profile section ---------- */
+.profile-section{ background: var(--white); }
+.editorial-grid.two-col{ display: grid; grid-template-columns: 0.75fr 1.25fr; gap: 60px; align-items: start; }
+.profile-portrait{ position: sticky; top: 120px; text-align: center; }
+
+/* ---------- timeline ---------- */
+.education-section{ background: var(--mist); }
+.timeline{ position: relative; max-width: 720px; margin: 0 auto; padding-left: 32px; border-left: 2px solid var(--line); }
+.timeline-item{ position: relative; padding-bottom: 42px; padding-left: 34px; }
+.timeline-item:last-child{ padding-bottom: 0; }
+.timeline-item::before{
+  content: ""; position: absolute; left: -41px; top: 4px;
+  width: 14px; height: 14px; border-radius: 50%;
+  background: var(--gold); border: 3px solid var(--paper);
+  box-shadow: 0 0 0 2px var(--gold);
+}
+.timeline-year{ font-family: var(--font-mono); color: var(--gold-deep); font-weight: 600; font-size: .9rem; display: block; margin-bottom: 4px; }
+.timeline-content h3{ font-size: 1.15rem; margin-bottom: .2em; }
+.timeline-content p{ margin: 0; }
+
+/* ---------- certifications ---------- */
+.certifications-section{ background: var(--white); }
+.cert-grid{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.cert-card{
+  background: var(--mist); border: 1px solid var(--line); border-radius: var(--radius-md);
+  padding: 24px; display: flex; flex-direction: column; gap: 10px; justify-content: space-between; min-height: 130px;
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+}
+.cert-card:hover{ transform: translateY(-5px); box-shadow: 0 18px 34px -18px rgba(15,32,56,.22); }
+.cert-card h3{ font-size: .98rem; margin: 0; }
+.cert-card span{ font-family: var(--font-mono); font-size: .78rem; color: var(--gold-deep); }
+
+/* ---------- employment ---------- */
+.employment-section{ background: var(--mist); }
+.job-block{
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-md);
+  padding: 40px; margin-bottom: 26px;
+}
+.job-header{ display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px; }
+.job-header h3{ margin-bottom: 0; }
+.job-dates{ font-family: var(--font-mono); color: var(--gold-deep); font-size: .88rem; }
+.job-org{ color: var(--royal); font-weight: 600; margin: 6px 0 20px; }
+.job-list{ display: flex; flex-direction: column; gap: 12px; }
+.job-list li{
+  padding-left: 22px; position: relative; font-size: .95rem; color: var(--ink-soft);
+}
+.job-list li::before{ content: "—"; position: absolute; left: 0; color: var(--gold-deep); }
+
+/* ---------- tabs ---------- */
+.teaching-section{ background: var(--white); }
+.tab-buttons{ display: flex; gap: 10px; justify-content: center; margin-bottom: 40px; flex-wrap: wrap; }
+.tab-btn{
+  padding: 12px 26px; border-radius: 100px; border: 1px solid var(--line);
+  background: var(--white); font-weight: 600; font-size: .92rem; cursor: pointer;
+  transition: background .3s var(--ease), color .3s var(--ease), border-color .3s var(--ease);
+}
+.tab-btn.active, .tab-btn:hover{ background: var(--navy); color: var(--white); border-color: var(--navy); }
+.tab-panel{ max-width: 720px; margin: 0 auto; }
+.course-list{ display: flex; flex-direction: column; gap: 14px; }
+.course-list li{
+  background: var(--mist); border-radius: var(--radius-sm); padding: 16px 20px; font-size: .95rem;
+}
+.course-list li strong{ color: var(--navy); font-family: var(--font-mono); font-size: .85rem; margin-right: 8px; }
+
+/* ---------- accordion ---------- */
+.phd-section{ background: var(--mist); }
+.accordion{ max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+.accordion-item{ background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-sm); overflow: hidden; }
+.accordion-trigger{
+  width: 100%; display: flex; justify-content: space-between; align-items: center;
+  padding: 20px 24px; background: none; border: none; cursor: pointer;
+  font-weight: 600; font-size: .96rem; color: var(--navy); text-align: left;
+}
+.accordion-icon{ font-family: var(--font-mono); color: var(--gold-deep); font-size: 1.2rem; transition: transform .3s var(--ease); }
+.accordion-trigger[aria-expanded="true"] .accordion-icon{ transform: rotate(45deg); }
+.accordion-panel{ padding: 0 24px 22px; }
+.accordion-panel p{ margin: 0; font-size: .92rem; }
+
+.section-cta{ display: flex; justify-content: center; gap: 18px; padding-bottom: 100px; flex-wrap: wrap; }
+
+/* ---------- contact page ---------- */
+.contact-section{ background: var(--white); }
+.contact-grid{ display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 50px; align-items: start; }
+.contact-cards{ display: grid; gap: 18px; }
+.contact-card{
+  display: flex; flex-direction: column; gap: 4px;
+  background: var(--mist); border: 1px solid var(--line); border-radius: var(--radius-md);
+  padding: 26px 28px;
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+}
+a.contact-card:hover{ transform: translateY(-4px); box-shadow: 0 20px 36px -18px rgba(15,32,56,.2); }
+.contact-icon{ font-size: 1.3rem; color: var(--gold-deep); margin-bottom: 6px; }
+.contact-label{ font-family: var(--font-mono); font-size: .74rem; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-soft); }
+.contact-value{ font-weight: 600; color: var(--navy); }
+.contact-card a{ color: var(--royal); font-weight: 600; font-size: .9rem; }
+
+.contact-form{
+  background: var(--mist); border: 1px solid var(--line); border-radius: var(--radius-lg);
+  padding: 44px;
+}
+.contact-form h2{ margin-bottom: 26px; }
+.form-row{ display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.form-field{ margin-bottom: 20px; display: flex; flex-direction: column; gap: 8px; }
+.form-field label{ font-weight: 600; font-size: .88rem; color: var(--navy); }
+.form-field input, .form-field textarea{
+  border: 1px solid var(--line); border-radius: var(--radius-sm);
+  padding: 13px 16px; font-family: var(--font-body); font-size: .95rem;
+  background: var(--white);
+  transition: border-color .25s var(--ease), box-shadow .25s var(--ease);
+  resize: vertical;
+}
+.form-field input:focus, .form-field textarea:focus{
+  outline: none; border-color: var(--royal);
+  box-shadow: 0 0 0 3px rgba(44,78,155,.15);
+}
+.form-field.invalid input, .form-field.invalid textarea{ border-color: #C0392B; }
+.field-error{ font-size: .78rem; color: #C0392B; min-height: 1em; }
+.form-success{
+  margin-top: 16px; padding: 14px 18px; border-radius: var(--radius-sm);
+  background: rgba(44,78,155,.1); color: var(--royal); font-weight: 600; font-size: .9rem;
+}
+
+.map-section{ padding-top: 0; }
+.map-frame{ border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15,32,56,.3); }
+.map-frame iframe{ width: 100%; height: 380px; border: 0; display: block; }
+
+
+/* ==========================================================================
+   Responsive breakpoints
+   ========================================================================== */
+
+/* ---------- large tablets / small desktop ---------- */
+@media (max-width: 1080px){
+  .wrap{ padding: 0 26px; }
+  .research-columns{ grid-template-columns: repeat(2, 1fr); }
+  .cert-grid{ grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- tablets ---------- */
+@media (max-width: 900px){
+  .main-nav{ display: none; }
+  .menu-toggle{ display: flex; }
+
+  .hero{ padding: 150px 0 90px; }
+  .hero-grid{ grid-template-columns: 1fr; text-align: center; gap: 50px; }
+  .hero-actions, .hero-social{ justify-content: center; }
+  .hero-lede{ margin-left: auto; margin-right: auto; }
+  .hero-figure{ order: -1; }
+
+  .stats-grid{ grid-template-columns: repeat(2, 1fr); row-gap: 36px; }
+
+  .skills-grid, .philosophy-grid, .engagement-grid,
+  .editorial-grid.two-col, .contact-grid{
+    grid-template-columns: 1fr;
+  }
+  .skills-list{ grid-template-columns: 1fr 1fr; }
+  .philosophy-media{ position: static; }
+  .profile-portrait{ position: static; margin-bottom: 20px; }
+
+  .research-columns{ grid-template-columns: 1fr; }
+  .pub-card{ grid-template-columns: 1fr; text-align: left; gap: 10px; }
+  .pub-link{ justify-self: start; }
+
+  .footer-grid{ grid-template-columns: 1fr; gap: 40px; }
+  .cert-grid{ grid-template-columns: 1fr; }
+  .form-row{ grid-template-columns: 1fr; }
+
+  .honors-grid{ grid-template-columns: 1fr; }
+  .membership-grid{ grid-template-columns: 1fr; }
+  .pub-toolbar{ flex-direction: column; align-items: stretch; }
+  .pub-count{ text-align: center; }
+}
+
+/* ---------- mobile ---------- */
+@media (max-width: 560px){
+  .wrap{ padding: 0 20px; }
+  .section{ padding: 76px 0; }
+  .hero{ padding: 130px 0 70px; }
+  .hero h1{ font-size: 2rem; }
+  .hero-actions{ flex-direction: column; align-items: stretch; }
+  .hero-actions .btn{ width: 100%; }
+
+  .stats-grid{ grid-template-columns: 1fr 1fr; gap: 28px; }
+  .stat-number{ font-size: 2rem; }
+
+  .drop-cap:first-letter{ font-size: 2.6rem; }
+
+  .job-block, .contact-form{ padding: 26px; }
+  .job-header{ flex-direction: column; align-items: flex-start; }
+
+  .footer-bottom{ flex-direction: column; gap: 8px; text-align: center; }
+
+  .scroll-top{ right: 18px; bottom: 18px; width: 42px; height: 42px; }
+
+  .tab-buttons{ flex-direction: column; }
+  .tab-btn{ width: 100%; }
+}
+
+
+/* ==========================================================================
+   Scroll-reveal & motion utility classes
+   Paired with js/animations.js (IntersectionObserver adds .in-view)
+   ========================================================================== */
+
+.reveal{
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity .7s var(--ease), transform .7s var(--ease);
+}
+.reveal.in-view{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* staggered children within a revealed group get incremental delay
+   via inline --d custom property set by JS */
+.reveal{ transition-delay: var(--d, 0s); }
+
+/* curve draw-in for hero SVG */
+.hero-curve path{
+  stroke-dasharray: 1500;
+  stroke-dashoffset: 1500;
+  animation: drawCurve 2.4s var(--ease) forwards;
+}
+#bellCurve{ animation-delay: .3s; }
+@keyframes drawCurve{
+  to{ stroke-dashoffset: 0; }
+}
+
+/* counters just rely on JS updating textContent; add a subtle pop */
+.stat-number.counting{ animation: pop .4s var(--ease); }
+@keyframes pop{
+  0%{ transform: scale(1); }
+  50%{ transform: scale(1.06); }
+  100%{ transform: scale(1); }
+}
+
+/* image / card hover zoom helper (available for future gallery use) */
+.hover-zoom{ overflow: hidden; }
+.hover-zoom img{ transition: transform .6s var(--ease); }
+.hover-zoom:hover img{ transform: scale(1.06); }
+
+/* page load fade for main content */
+main{
+  animation: pageFade .6s var(--ease);
+}
+@keyframes pageFade{
+  from{ opacity: 0; }
+  to{ opacity: 1; }
+}
+
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand" aria-label="Adebukola Taiwo — Home">
+      <span class="brand-mark" aria-hidden="true">AT</span>
+      <span class="brand-name">Adebukola&nbsp;Taiwo</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="publications.html" class="active">Publications</a></li>
+        <li><a href="awards.html">Awards &amp; Service</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-small btn-gold nav-cta">Let's Chat</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="publications.html">Publications</a></li>
+    <li><a href="awards.html">Awards &amp; Service</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="contact.html" class="btn btn-gold">Let's Chat</a></li>
+  </ul>
+</div>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow reveal">Articles · 2008–2025</p>
+      <h1 class="reveal">Publications</h1>
+      <p class="reveal page-hero-lede">Thirty-nine peer-reviewed works spanning mental health
+      assessment, cognitive and emotional intelligence testing, and educational measurement —
+      search by keyword or filter by year.</p>
+    </div>
+    <div class="hero-curve page-hero-curve" aria-hidden="true">
+      <svg viewBox="0 0 1200 300" preserveAspectRatio="none">
+        <path d="M0 260 C 200 260, 320 260, 420 160 C 520 40, 560 40, 640 40 C 720 40, 780 260, 880 260 C 980 260, 1080 260, 1200 260" />
+      </svg>
+    </div>
+  </section>
+
+  <section class="section publications-section" style="padding-top:60px;">
+    <div class="wrap">
+
+      <div class="pub-toolbar reveal">
+        <div class="pub-search-field">
+          <input type="text" id="pubSearch" placeholder="Search title, author, or journal…" aria-label="Search publications">
+        </div>
+        <div class="pub-year-field">
+          <select id="pubYearFilter" aria-label="Filter by year">
+            <option value="all">All years</option>
+          </select>
+        </div>
+        <span class="pub-count" id="pubCount">39 publications</span>
+      </div>
+
+      <p class="pub-empty" id="pubEmpty" hidden>No publications match your search. Try a different keyword or year.</p>
+
+      <div class="pub-list" id="pubResults"></div>
+
+      <div class="pub-pager" id="pubPager"></div>
+    </div>
+  </section>
+
+  <div class="wrap section-cta reveal">
+    <a href="about.html" class="btn btn-outline">← Back to About</a>
+    <a href="contact.html" class="btn btn-navy">Discuss a Collaboration</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">AT</span>
+      <p>Adebukola Taiwo.</p>
+      <p class="footer-tagline">Accomplished Psychometrician with skills of Data Analytics.
+      Highly skilled in Quantitative and Qualitative Research, Psychological Assessment,
+      Clinical Research, Educational Assessment and Organizational Assessment.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="awards.html">Awards &amp; Service</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="footer-social">
+      <h4>Connect</h4>
+      <div class="social-icons">
+        <a href="https://scholar.google.com/citations?hl=en&user=IP0xOokAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar">G+</a>
+        <a href="https://www.researchgate.net/profile/Adebukola-Taiwo" target="_blank" rel="noopener" aria-label="ResearchGate">RG</a>
+        <a href="https://www.linkedin.com/in/adebukola-taiwo" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+        <a href="https://orcid.org/0000-0003-2909-2300" target="_blank" rel="noopener" aria-label="ORCID">iD</a>
+      </div>
+      <a href="mailto:ak.taiwo5@gmail.com" class="btn btn-small btn-outline-light">Send Email</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>Copyright © 2025 Adebukola Taiwo</p>
+    <p>Design by Three65web</p>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+<script>
+/* ==========================================================================
+   Core interactions: sticky nav, mobile menu, tabs, accordion,
+   scroll-to-top, button ripple, contact form validation.
+   ========================================================================== */
+(function () {
+  "use strict";
+
+  /* ---------- sticky header ---------- */
+  var header = document.getElementById("siteHeader");
+  function onScrollHeader() {
+    if (!header) return;
+    if (window.scrollY > 40) header.classList.add("scrolled");
+    else header.classList.remove("scrolled");
+  }
+  document.addEventListener("scroll", onScrollHeader, { passive: true });
+  onScrollHeader();
+
+  /* ---------- mobile nav ---------- */
+  var menuToggle = document.getElementById("menuToggle");
+  var mobileNav = document.getElementById("mobileNav");
+  if (menuToggle && mobileNav) {
+    menuToggle.addEventListener("click", function () {
+      var isOpen = mobileNav.classList.toggle("open");
+      menuToggle.classList.toggle("open", isOpen);
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      mobileNav.setAttribute("aria-hidden", String(!isOpen));
+      document.body.style.overflow = isOpen ? "hidden" : "";
+    });
+    mobileNav.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        mobileNav.classList.remove("open");
+        menuToggle.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        mobileNav.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      });
+    });
+  }
+
+  /* ---------- scroll to top ---------- */
+  var scrollTopBtn = document.getElementById("scrollTop");
+  if (scrollTopBtn) {
+    document.addEventListener(
+      "scroll",
+      function () {
+        scrollTopBtn.classList.toggle("visible", window.scrollY > 500);
+      },
+      { passive: true }
+    );
+    scrollTopBtn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  /* ---------- button ripple ---------- */
+  document.querySelectorAll(".btn").forEach(function (btn) {
+    btn.addEventListener("click", function (e) {
+      var rect = btn.getBoundingClientRect();
+      btn.style.setProperty("--rx", e.clientX - rect.left + "px");
+      btn.style.setProperty("--ry", e.clientY - rect.top + "px");
+      btn.classList.remove("rippling");
+      // force reflow to restart animation
+      void btn.offsetWidth;
+      btn.classList.add("rippling");
+    });
+  });
+
+  /* ---------- teaching tabs ---------- */
+  var tabButtons = document.querySelectorAll(".tab-btn");
+  if (tabButtons.length) {
+    tabButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var target = btn.getAttribute("data-tab");
+        document.querySelectorAll(".tab-btn").forEach(function (b) {
+          b.classList.toggle("active", b === btn);
+          b.setAttribute("aria-selected", String(b === btn));
+        });
+        document.querySelectorAll(".tab-panel").forEach(function (panel) {
+          var match = panel.id === target;
+          panel.classList.toggle("active", match);
+          panel.hidden = !match;
+        });
+      });
+    });
+  }
+
+  /* ---------- PhD accordion ---------- */
+  document.querySelectorAll(".accordion-trigger").forEach(function (trigger) {
+    trigger.addEventListener("click", function () {
+      var panel = trigger.nextElementSibling;
+      var expanded = trigger.getAttribute("aria-expanded") === "true";
+      trigger.setAttribute("aria-expanded", String(!expanded));
+      panel.hidden = expanded;
+    });
+  });
+
+  /* ---------- contact form validation ---------- */
+  var form = document.getElementById("contactForm");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var valid = true;
+      form.querySelectorAll("[required]").forEach(function (field) {
+        var wrapper = field.closest(".form-field");
+        var errorEl = wrapper ? wrapper.querySelector(".field-error") : null;
+        var isEmail = field.type === "email";
+        var value = field.value.trim();
+        var fieldValid = value.length > 0 && (!isEmail || /^\S+@\S+\.\S+$/.test(value));
+
+        if (wrapper) wrapper.classList.toggle("invalid", !fieldValid);
+        if (errorEl) {
+          errorEl.textContent = fieldValid
+            ? ""
+            : isEmail
+            ? "Please enter a valid email address."
+            : "This field is required.";
+        }
+        if (!fieldValid) valid = false;
+      });
+
+      var successEl = document.getElementById("formSuccess");
+      if (valid) {
+        if (successEl) successEl.hidden = false;
+        form.reset();
+        form.querySelectorAll(".form-field").forEach(function (w) {
+          w.classList.remove("invalid");
+        });
+      } else if (successEl) {
+        successEl.hidden = true;
+      }
+    });
+  }
+})();
+
+
+/* ==========================================================================
+   Scroll reveal, staggered groups, animated counters, reading progress bar.
+   ========================================================================== */
+(function () {
+  "use strict";
+
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- reading progress bar ---------- */
+  var progressBar = document.getElementById("progressBar");
+  function updateProgress() {
+    if (!progressBar) return;
+    var scrollTop = window.scrollY;
+    var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    var pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+    progressBar.style.width = pct + "%";
+  }
+  document.addEventListener("scroll", updateProgress, { passive: true });
+  updateProgress();
+
+  /* ---------- staggered delay within sibling groups ---------- */
+  var groups = document.querySelectorAll(
+    ".research-columns, .skills-list, .pub-list, .cert-grid, .stats-grid, .accordion"
+  );
+  groups.forEach(function (group) {
+    var children = group.querySelectorAll(".reveal");
+    children.forEach(function (child, i) {
+      child.style.setProperty("--d", Math.min(i * 0.08, 0.4) + "s");
+    });
+  });
+
+  /* ---------- scroll reveal ---------- */
+  var revealEls = document.querySelectorAll(".reveal");
+  if (reduceMotion || !("IntersectionObserver" in window)) {
+    revealEls.forEach(function (el) { el.classList.add("in-view"); });
+  } else {
+    var io = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in-view");
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15, rootMargin: "0px 0px -60px 0px" }
+    );
+    revealEls.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---------- animated counters ---------- */
+  var counters = document.querySelectorAll(".stat-number[data-count]");
+  function animateCounter(el) {
+    var target = parseInt(el.getAttribute("data-count"), 10) || 0;
+    var duration = 1400;
+    var startTime = null;
+
+    function step(timestamp) {
+      if (!startTime) startTime = timestamp;
+      var progress = Math.min((timestamp - startTime) / duration, 1);
+      var eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.round(eased * target);
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = target;
+        el.classList.add("counting");
+      }
+    }
+    requestAnimationFrame(step);
+  }
+
+  if (counters.length) {
+    if (reduceMotion || !("IntersectionObserver" in window)) {
+      counters.forEach(function (el) {
+        el.textContent = el.getAttribute("data-count");
+      });
+    } else {
+      var counterIO = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              animateCounter(entry.target);
+              counterIO.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.4 }
+      );
+      counters.forEach(function (el) { counterIO.observe(el); });
+    }
+  }
+})();
+
+</script>
+<script>
+/* ==========================================================================
+   Publications data — full peer-reviewed record from CV (2025).
+   Consumed by publications.html via js/publications.js
+   ========================================================================== */
+var PUBLICATIONS = [
+  { year: 2025, title: "Materialism and the Prevalence of Financially Motivated Offending Behaviour among Secondary School Students in Southwestern Nigeria", authors: "Taiwo, A. K., Adegunle, S. O.", journal: "Journal of Crime and Criminal Behaviour, ISSN: 2582-0244, Vol. 5, No. 1 (in press)" },
+  { year: 2025, title: "Multi-systemic and Mentalization-based Therapies in the Reduction of Violent Behaviour among Juvenile Offenders in Southwestern Nigeria", authors: "Nurudeen, O. A. and Taiwo, A. K.", journal: "Global Scientific Journal, Vol. 13, Issue 2, 1080–1098. ISSN 2320-9186" },
+  { year: 2024, title: "Correlates of Examination Anxiety among Secondary School Students in Ibadan Metropolis", authors: "Taiwo, A. K., Ojuolape, M. O., Akintayo, S. O., Asiyanbi M. S.", journal: "Harvard Research and Publications International; Journal of Innovation Research and Advanced Studies, Vol. 22, No. 4" },
+  { year: 2024, title: "Development and Validation of Career Choice Inventory among Secondary School Adolescents in Nigeria", authors: "Taiwo, A. K. and Akintayo, S. O.", journal: "Counselling and Behavioural Studies Journal, Vol. 14, 18–36. ISSN 2315-7518" },
+  { year: 2024, title: "Self-esteem and Socio-economic Status as Determinants of Violent Behaviour among Juvenile Offenders in Oyo State, Nigeria", authors: "Nurudeen, O. A. and Taiwo, A. K.", journal: "The Journal of Positive Psychology and Counseling, Vol. 14, No. 1, 244–257" },
+  { year: 2023, title: "Gender Differences in Cognitive Intelligence Testing: An Exploration of the Differential Item Functioning Among Adolescents in Nigeria", authors: "Taiwo, A. K. and Adeoye A.", journal: "International Journal of Research and Innovation in Social Science, Vol. 7, Issue 6: 1522–1531" },
+  { year: 2023, title: "Comparison of African Indigenous and Western Intelligence Tests using Validation Processes of Bakare Progressive Matrix and Wechsler Adult Intelligence Tests", authors: "Taiwo, A. K. and Ojuolape, M. O.", journal: "International Journal of Research and Innovation in Social Science, Vol. 7, Issue 6: 739–750" },
+  { year: 2023, title: "Rebellious Behaviour among Undergraduates in the South-West, Nigeria: Efficacy of Solution-Focused and Dialectical Behaviour Therapies", authors: "Taiwo, A. K. and Omitade, O. A.", journal: "Global Scientific Journal, Vol. 11, Issue 7: 1987–2009" },
+  { year: 2023, title: "Hidden Threats in Class-Skipping Among Public Secondary School Students in Nigeria: A Need for Motives-Oriented Prevention Counselling", authors: "Taiwo, A. K. and Dada, I. T.", journal: "International Journal of Research and Analytical Review, Vol. 10, Issue 3: 62–67" },
+  { year: 2022, title: "Prevalence, Causes, and Impact of Self-Reported Vision Impairment among Older People in China: Findings from the China Health and Retirement Longitudinal Study", authors: "Ali, S., Jinfeng, D., Babar, N. A., and Taiwo, A. K.", journal: "British Journal of Visual Impairment, SAGE, pp. 1–21", doi: "10.1177/02646196221099160" },
+  { year: 2022, title: "Counsellors/Teachers' Perception of School Connectedness on Class Skippers' Mental Health and SDG Four in Lagos State, Nigeria", authors: "Taiwo, A. K., and Dada I. T.", journal: "The Journal of Positive Psychology and Counselling, Vol. 6: 41–51" },
+  { year: 2022, title: "Self-esteem and Job Status on Workplace Incivility among Non-teaching Staff of Colleges of Education in Oyo State, Nigeria", authors: "Taiwo, A. K., and AbdulRamon, M. O.", journal: "Journal of Specialised and Professional Education, Tai Solarin University of Education, Vol. 6, No. 1" },
+  { year: 2021, title: "Differential Estimate of Bias in Age and Gender on Mathematics Anxiety among Secondary School Adolescents in Ibadan, Oyo State, Nigeria", authors: "Taiwo, A. K.", journal: "European Modern Studies Journal, Vol. 5, No. 6, pp. 557–570. ISSN: 2522-9400" },
+  { year: 2021, title: "A Confirmatory Factor Analysis of Pseudo-Dyscalculia Scale among Undergraduates in Ibadan, Nigeria", authors: "Taiwo, A. K. and Adegunle S. O.", journal: "European Modern Studies Journal, Vol. 5, No. 6, pp. 339–352. ISSN: 2522-9400" },
+  { year: 2020, title: "Authenticating Psychometric Properties of DASS and MDI for Measuring Depression Severity among Adolescents in Ibadan Metropolis, Nigeria", authors: "Taiwo, A. K.", journal: "IOSR Journal of Humanities and Social Science (IOSR-JHSS), Vol. 25, Issue 6, Series 6, pp. 25–35. e-ISSN: 2279-0837" },
+  { year: 2020, title: "A Three-Model Parameters of Chemistry Achievement Test among Secondary School Students in Ibadan Metropolis, Nigeria", authors: "Taiwo, A. K.", journal: "International Journal of Scientific and Research Publication, Vol. 10, Issue 6, pp. 751–759", doi: "10.29322/IJSRP.10.06.2020.p10288" },
+  { year: 2020, title: "Normalizing Fluctuating and Directional Asymmetrical Data of Mathematics Achievement and Some Psychological Indices among Secondary School Students in Ogun State, Nigeria", authors: "Taiwo, A. K.", journal: "IOSR Journal of Research & Method in Education (IOSR-JRME), Vol. 10, Issue 3, pp. 51–61. e-ISSN: 2320-1959" },
+  { year: 2019, title: "Non-Linear Trend Analysis of Test Anxiety and Some Demographic Factors among Low-Achieving Undergraduates in a Public University in Ibadan Metropolis, Nigeria", authors: "Taiwo, A. K.", journal: "Nigerian Journal of Applied Psychology, Vol. 21, No. 2, pp. 235–259" },
+  { year: 2019, title: "Development and Validation of Academic Connectedness among University Students in Ibadan, Nigeria", authors: "Taiwo, A. K.", journal: "Studies in the Social Sciences, Vol. 1, No. 1: 142–167" },
+  { year: 2018, title: "Psychometric Properties and Use of Social Anxiety Inventory among Adolescents in Ibadan Metropolis", authors: "Taiwo, A. K.", journal: "The Journal of Positive Psychology and Counselling, Vol. 2, No. 1: 86–111" },
+  { year: 2018, title: "Development and Validation of 4-Factor Mathematics Anxiety Scale among Secondary School Students in Ibadan", authors: "Taiwo, A. K., and Rasaq T. A.", journal: "Nigerian Journal of Applied Psychology, Vol. 20, No. 1: 66–89" },
+  { year: 2018, title: "Revalidation of Indigenous Standardized Scale Using Ibadan Creativity Assessment Scale (ICAS)", authors: "Taiwo, A. K., and Judah C.", journal: "In Africa and Education: 2030 Agenda, Grab Educ. Printers, pp. 583–613" },
+  { year: 2017, title: "Evaluation of Achievement Test in English Language using Item Response Theory and Classical Test Theory", authors: "Taiwo, A. K., and Rasaq T. A.", journal: "The Journal of Positive Psychology and Counselling, Vol. 1, No. 2: 98–129" },
+  { year: 2017, title: "Development and Validation of Five-Factor Workplace Aggression among Non-academic Staff in University of Ibadan", authors: "Taiwo, A. K., and Akinde O.", journal: "Nigerian Journal of Clinical and Counselling Psychology, Vol. 25, No. 1: 321–346" },
+  { year: 2016, title: "Validating Triggers of Suicidal Ideation Scale among Adolescents in Ibadan", authors: "Taiwo, A. K., and Sanusi, B. F.", journal: "Nigerian Journal of Clinical and Counselling Psychology, Vol. 23, No. 1: 279–303" },
+  { year: 2016, title: "Predictive Estimates of Test Anxiety among Secondary School Students in Ibadan", authors: "Taiwo, A. K.", journal: "In Issues in Teacher Education, Educational Assessment and Research Network in Africa, pp. 190–206" },
+  { year: 2015, title: "Assessing the Psychological Factors Predicting Workers' Output among Local Government Workers in Oyo State", authors: "Taiwo, A. K., Owodunni, A. A. and Afonja, O. A.", journal: "African Journal for the Psychological Studies of Social Issues, Vol. 18, No. 2: 132–143" },
+  { year: 2015, title: "Principals' Leadership Styles and Leader-Member-Exchange (LMX) as Predictors of Organisational Commitment of Secondary School Teachers in Oyo State", authors: "Salami, S. O., Taiwo, A. K. and Adelaja, S. A.", journal: "Ibadan Journal of Educational Studies, Vol. 12, No. 1: 138–154" },
+  { year: 2015, title: "Influence of Emotional Intelligence, Sense of Coherence and Self Concept on Attitude towards Help-Seeking Behaviour among Secondary School Students in Ibadan", authors: "Salami, S. O., Taiwo, A. K., and Ige, A.", journal: "Ibadan Journal of Educational Studies, Vol. 12, No. 2, pp. 269–283" },
+  { year: 2014, title: "Psychometric Properties of Akinboye's Emotional Intelligence Tests from Creativity Paradigm", authors: "Taiwo, A. K.", journal: "African Journal for the Psychological Studies of Social Issues, Vol. 17, No. 2: 87–100" },
+  { year: 2014, title: "Reducing Mathematics Anxiety Among Students with Pseudo-Dyscalculia in Ibadan through Numerical Cognition and Emotional Freedom Techniques: Moderating Effect of Mathematics Efficacy", authors: "Aremu, A. O. and Taiwo, A. K.", journal: "African Journal for the Psychological Studies of Social Issues, Vol. 17, No. 1: 113–129" },
+  { year: 2014, title: "Quality Assurance in Research: Reliability, Validity, and Standardization", authors: "Aremu, A. O., and Taiwo, A. K.", journal: "In Research Methods in Peace and Conflict Studies, John Archers Publishers Ltd, pp. 149–164" },
+  { year: 2011, title: "Marital Conflict and Domestic Violence as Factors Predisposing Adolescents to Poor Academic Performance in South-Western Nigeria", authors: "Jimoh, A. M., Taiwo, A. K., and Adetona, M. B.", journal: "Nigerian Journal of Clinical and Counselling Psychology, Vol. 16" },
+  { year: 2010, title: "Predictors of Aggressive Behaviour among Senior Secondary Adolescents in Ibadan Metropolis", authors: "Hammed, T. A., Taiwo, A. K. and Muritala, M. A.", journal: "African Journal for the Study of Educational Issues, Vol. 5, No. 1: 13–21" },
+  { year: 2010, title: "Psychological Factors Promoting Conflict Management Skills among Bank Workers in Lagos State, Nigeria", authors: "Hammed, T. A. and Taiwo, A. K.", journal: "International Journal of Applied Psychology and Human Performance, Vol. 6, No. 1: 1113–1129" },
+  { year: 2010, title: "Gender Differences in Knowledge, Attitude and Practice of Conflict Management among Students of University of Ibadan", authors: "Hammed, T. A. and Taiwo, A. K.", journal: "Journal of Applied Education and Vocational Research, Vol. 7, Issue 2: 137–154" },
+  { year: 2009, title: "Psychosocial Variables as Predictors of Work-Family Conflict among Secondary School Teachers in Irele Local Government Area, Ondo State, Nigeria", authors: "Hammed T. Ayo, Agofure Stephen Henry, and Taiwo Adebukola K.", journal: "Medwell Journal, Vol. 6 (1), pp. 11–18. ISSN: 1683-8831" },
+  { year: 2008, title: "Psychosocial Risk Factors as Predictors of Youth Violence among In-school Secondary Students in Minna, Niger State", authors: "Hammed, T. A. and Taiwo, A. K.", journal: "Ibadan Journal of Educational Studies, Vol. 5, Issue 2: 1–27" },
+  { year: 2008, title: "Influence of Emotional Intelligence on Job Stress among Police Officers in Ibadan", authors: "Ajibola O. Falaye, Charles O. Udosiri and Taiwo Adebukola K.", journal: "Nigeria Journal of Social Science and Education in Africa (JOSEA), Vol. 7 (2)" }
+];
+
+</script>
+<script>
+/* ==========================================================================
+   Publications page: render cards from PUBLICATIONS data,
+   with live search, year filter, and pagination.
+   ========================================================================== */
+(function () {
+  "use strict";
+  if (typeof PUBLICATIONS === "undefined") return;
+
+  var PAGE_SIZE = 8;
+  var state = { query: "", year: "all", page: 1 };
+
+  var listEl = document.getElementById("pubResults");
+  var searchEl = document.getElementById("pubSearch");
+  var yearEl = document.getElementById("pubYearFilter");
+  var countEl = document.getElementById("pubCount");
+  var pagerEl = document.getElementById("pubPager");
+  var emptyEl = document.getElementById("pubEmpty");
+
+  if (!listEl) return;
+
+  /* populate year filter */
+  var years = Array.from(new Set(PUBLICATIONS.map(function (p) { return p.year; }))).sort(function (a, b) { return b - a; });
+  years.forEach(function (y) {
+    var opt = document.createElement("option");
+    opt.value = y;
+    opt.textContent = y;
+    yearEl.appendChild(opt);
+  });
+
+  function getFiltered() {
+    var q = state.query.trim().toLowerCase();
+    return PUBLICATIONS.filter(function (p) {
+      var matchesYear = state.year === "all" || String(p.year) === state.year;
+      var haystack = (p.title + " " + p.authors + " " + p.journal).toLowerCase();
+      var matchesQuery = !q || haystack.indexOf(q) !== -1;
+      return matchesYear && matchesQuery;
+    });
+  }
+
+  function render() {
+    var filtered = getFiltered();
+    var totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+    state.page = Math.min(state.page, totalPages);
+    var start = (state.page - 1) * PAGE_SIZE;
+    var pageItems = filtered.slice(start, start + PAGE_SIZE);
+
+    countEl.textContent = filtered.length + (filtered.length === 1 ? " publication" : " publications");
+    emptyEl.hidden = filtered.length !== 0;
+    listEl.innerHTML = "";
+
+    pageItems.forEach(function (pub, i) {
+      var card = document.createElement("article");
+      card.className = "pub-card reveal in-view";
+      card.style.setProperty("--d", Math.min(i * 0.05, 0.3) + "s");
+
+      var doiLine = pub.doi
+        ? '<a class="pub-link" href="https://doi.org/' + pub.doi + '" target="_blank" rel="noopener">View DOI →</a>'
+        : '<span class="pub-link pub-link-muted">Full text on request</span>';
+
+      card.innerHTML =
+        '<span class="pub-year">' + pub.year + "</span>" +
+        '<div class="pub-body"><h3>' + escapeHtml(pub.title) + "</h3>" +
+        '<p class="pub-authors">' + escapeHtml(pub.authors) + "</p>" +
+        '<p class="pub-journal">' + escapeHtml(pub.journal) + "</p></div>" +
+        doiLine;
+      listEl.appendChild(card);
+    });
+
+    renderPager(totalPages);
+  }
+
+  function renderPager(totalPages) {
+    pagerEl.innerHTML = "";
+    if (totalPages <= 1) return;
+
+    var prev = document.createElement("button");
+    prev.textContent = "← Prev";
+    prev.className = "pager-btn";
+    prev.disabled = state.page === 1;
+    prev.addEventListener("click", function () { state.page--; render(); scrollToList(); });
+    pagerEl.appendChild(prev);
+
+    for (var p = 1; p <= totalPages; p++) {
+      (function (p) {
+        var btn = document.createElement("button");
+        btn.textContent = p;
+        btn.className = "pager-btn" + (p === state.page ? " active" : "");
+        btn.addEventListener("click", function () { state.page = p; render(); scrollToList(); });
+        pagerEl.appendChild(btn);
+      })(p);
+    }
+
+    var next = document.createElement("button");
+    next.textContent = "Next →";
+    next.className = "pager-btn";
+    next.disabled = state.page === totalPages;
+    next.addEventListener("click", function () { state.page++; render(); scrollToList(); });
+    pagerEl.appendChild(next);
+  }
+
+  function scrollToList() {
+    listEl.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function escapeHtml(str) {
+    var div = document.createElement("div");
+    div.textContent = str;
+    return div.innerHTML;
+  }
+
+  var debounceTimer;
+  searchEl.addEventListener("input", function () {
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(function () {
+      state.query = searchEl.value;
+      state.page = 1;
+      render();
+    }, 180);
+  });
+
+  yearEl.addEventListener("change", function () {
+    state.year = yearEl.value;
+    state.page = 1;
+    render();
+  });
+
+  render();
+})();
+
+</script>
+</body>
+</html>
