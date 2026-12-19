@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" role="img" aria-label="Laurel emblem">
+  <defs>
+    <linearGradient id="laurelGold" x1="40" y1="330" x2="320" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8E6D2E"/>
+      <stop offset=".5" stop-color="#D9BC78"/>
+      <stop offset="1" stop-color="#F0DCA8"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#E3C783" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#E3C783" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="180" cy="180" r="170" fill="url(#coreGlow)"/>
+  <circle cx="180" cy="180" r="120" stroke="url(#laurelGold)" stroke-opacity=".55" stroke-width="1"/>
+  <circle cx="180" cy="180" r="138" stroke="url(#laurelGold)" stroke-opacity=".28" stroke-width="1" stroke-dasharray="2 8"/>
+
+  <!-- left branch -->
+  <g stroke="url(#laurelGold)" stroke-width="2.2" stroke-linecap="round">
+    <path d="M148 322 C 86 290, 44 228, 48 152"/>
+    <g fill="url(#laurelGold)" stroke="none">
+      <ellipse cx="84" cy="296" rx="20" ry="7" transform="rotate(-38 84 296)"/>
+      <ellipse cx="62" cy="262" rx="21" ry="7" transform="rotate(-58 62 262)"/>
+      <ellipse cx="50" cy="220" rx="21" ry="7" transform="rotate(-78 50 220)"/>
+      <ellipse cx="48" cy="176" rx="19" ry="6.5" transform="rotate(-98 48 176)"/>
+      <ellipse cx="96" cy="286" rx="17" ry="6" transform="rotate(28 96 286)"/>
+      <ellipse cx="72" cy="248" rx="17" ry="6" transform="rotate(18 72 248)"/>
+      <ellipse cx="58" cy="204" rx="16" ry="5.5" transform="rotate(8 58 204)"/>
+      <ellipse cx="56" cy="162" rx="14" ry="5" transform="rotate(-8 56 162)"/>
+    </g>
+  </g>
+
+  <!-- right branch -->
+  <g stroke="url(#laurelGold)" stroke-width="2.2" stroke-linecap="round">
+    <path d="M212 322 C 274 290, 316 228, 312 152"/>
+    <g fill="url(#laurelGold)" stroke="none">
+      <ellipse cx="276" cy="296" rx="20" ry="7" transform="rotate(38 276 296)"/>
+      <ellipse cx="298" cy="262" rx="21" ry="7" transform="rotate(58 298 262)"/>
+      <ellipse cx="310" cy="220" rx="21" ry="7" transform="rotate(78 310 220)"/>
+      <ellipse cx="312" cy="176" rx="19" ry="6.5" transform="rotate(98 312 176)"/>
+      <ellipse cx="264" cy="286" rx="17" ry="6" transform="rotate(-28 264 286)"/>
+      <ellipse cx="288" cy="248" rx="17" ry="6" transform="rotate(-18 288 248)"/>
+      <ellipse cx="302" cy="204" rx="16" ry="5.5" transform="rotate(-8 302 204)"/>
+      <ellipse cx="304" cy="162" rx="14" ry="5" transform="rotate(8 304 162)"/>
+    </g>
+  </g>
+
+  <!-- star -->
+  <path d="M180 64 l7.4 18.4 19.9 1.6 -15.1 13 4.6 19.4 -16.8 -10.2 -16.8 10.2 4.6 -19.4 -15.1 -13 19.9 -1.6z" fill="url(#laurelGold)"/>
+
+  <!-- bell curve inside -->
+  <path d="M108 236 C 140 236, 152 230, 164 212 C 174 196, 176 150, 180 150 C 184 150, 186 196, 196 212 C 208 230, 220 236, 252 236" stroke="url(#laurelGold)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M108 250H252" stroke="url(#laurelGold)" stroke-opacity=".45" stroke-width="1"/>
+  <text x="180" y="206" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="34" fill="url(#laurelGold)">AT</text>
+</svg>

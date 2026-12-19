@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" fill="none" role="img" aria-label="Psychometric bell curve illustration">
+  <defs>
+    <linearGradient id="bellFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2E53A3" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#2E53A3" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#2E53A3" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bellStroke" x1="0" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2E53A3"/>
+      <stop offset="1" stop-color="#4C74CE"/>
+    </linearGradient>
+    <linearGradient id="goldStroke" x1="0" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9A7833"/>
+      <stop offset=".55" stop-color="#C8A45C"/>
+      <stop offset="1" stop-color="#E3C783"/>
+    </linearGradient>
+    <linearGradient id="axisFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F2542" stop-opacity="0"/>
+      <stop offset=".15" stop-color="#0F2542" stop-opacity=".22"/>
+      <stop offset=".85" stop-color="#0F2542" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#0F2542" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- fine grid -->
+  <g stroke="#0F2542" stroke-opacity=".07" stroke-width="1">
+    <path d="M60 60H660M60 130H660M60 200H660M60 270H660M60 340H660M60 410H660M60 480H660"/>
+    <path d="M60 50V500M150 50V500M240 50V500M330 50V500M420 50V500M510 50V500M600 50V500M660 50V500"/>
+  </g>
+
+  <!-- bell curve fill -->
+  <path d="M60 480 C 150 480, 210 470, 260 400 C 310 330, 330 110, 360 110 C 390 110, 410 330, 460 400 C 510 470, 570 480, 660 480 Z" fill="url(#bellFill)"/>
+  <!-- bell curve stroke -->
+  <path d="M60 480 C 150 480, 210 470, 260 400 C 310 330, 330 110, 360 110 C 390 110, 410 330, 460 400 C 510 470, 570 480, 660 480" stroke="url(#bellStroke)" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- item characteristic curve (gold) -->
+  <path d="M60 440 C 170 440, 250 436, 320 400 C 380 368, 400 240, 450 180 C 500 120, 580 104, 660 100" stroke="url(#goldStroke)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 9"/>
+
+  <!-- baseline -->
+  <path d="M40 480H680" stroke="url(#axisFade)" stroke-width="1.5"/>
+
+  <!-- confidence band markers -->
+  <g stroke="#2E53A3" stroke-opacity=".35" stroke-width="1" stroke-dasharray="4 6">
+    <path d="M300 480V270M420 480V270"/>
+  </g>
+  <g fill="#2E53A3" fill-opacity=".55" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="1.5">
+    <text x="288" y="512">-1 SD</text>
+    <text x="404" y="512">+1 SD</text>
+    <text x="348" y="512">μ</text>
+  </g>
+
+  <!-- data points -->
+  <g fill="#C8A45C">
+    <circle cx="360" cy="110" r="7"/>
+    <circle cx="360" cy="110" r="13" fill="#C8A45C" fill-opacity=".18"/>
+    <circle cx="260" cy="400" r="5"/>
+    <circle cx="460" cy="400" r="5"/>
+    <circle cx="450" cy="180" r="5"/>
+    <circle cx="150" cy="446" r="4" fill="#2E53A3"/>
+    <circle cx="570" cy="446" r="4" fill="#2E53A3"/>
+  </g>
+
+  <!-- small scatter accents -->
+  <g fill="#2E53A3" fill-opacity=".5">
+    <circle cx="110" cy="110" r="3"/><circle cx="140" cy="160" r="2.5"/><circle cx="92" cy="180" r="2"/>
+    <circle cx="620" cy="140" r="3"/><circle cx="640" cy="200" r="2"/><circle cx="590" cy="220" r="2.5"/>
+  </g>
+  <g stroke="#C8A45C" stroke-width="1.5" stroke-linecap="round" stroke-opacity=".8">
+    <path d="M104 116L122 100M628 146L646 132"/>
+  </g>
+</svg>
